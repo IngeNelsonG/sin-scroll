@@ -1,0 +1,121 @@
+# Sin Scroll
+
+Instagram y YouTube en el iPhone, sin Reels, sin Shorts y sin feed infinito.
+Gratis, sin cuenta de desarrollador y en un solo archivo que puedes leer completo.
+
+![La pausa al entrar, y la búsqueda de YouTube sin filtro y con filtro](docs/antes-despues.png)
+
+| | Se va | Se queda |
+|---|---|---|
+| **Instagram** | Reels, feed de inicio, cuadrícula de Explorar | Mensajes, historias, perfiles, búsqueda |
+| **YouTube** | Shorts, inicio, recomendados y, en computador, la reproducción automática | Búsqueda, suscripciones, videos normales |
+
+Si alguien te manda un Reel o un Short, se abre solo ese, sin "siguiente".
+
+## Por qué existe
+
+Los límites de tiempo del celular se saltan con un botón. Y borrar Instagram o YouTube
+también quita lo útil: los mensajes, un tutorial, una búsqueda.
+
+El iPhone no deja que nadie modifique la app de Instagram por dentro. Pero las dos
+tienen versión web, y esa sí se puede limpiar. Por eso son dos piezas:
+
+1. **El filtro** limpia la versión web en Safari.
+2. **El candado** quita las apps originales y evita que las reinstales en un mal momento.
+
+## 1. Instalar el filtro
+
+Necesitas un iPhone con iOS 15.4 o superior. Los nombres de los ajustes están en
+inglés, como en las capturas; en tu iPhone pueden salir en español.
+
+1. Instala [Userscripts](https://apps.apple.com/app/userscripts/id1463298887) (gratis y de
+   [código abierto](https://github.com/quoid/userscripts)) y ábrela una vez.
+2. **Settings → Apps → Safari → Extensions → Userscripts**: actívala.
+3. **Settings → Apps → Safari → Preload Top Hit**: apágalo. Encendido, Safari carga la página por
+   adelantado y [se salta el filtro](https://github.com/quoid/userscripts/issues/977).
+4. Descarga [`sin-scroll.user.js`](sin-scroll.user.js) (botón *Download raw file*) y muévelo, con la app
+   Archivos, a **En mi iPhone → Userscripts**.
+5. Abre `instagram.com` en Safari → botón de menú de la barra → **Userscripts** → permitir siempre
+   **en este sitio web**. Repite con `m.youtube.com`. No hace falta darle permiso para todos los sitios.
+6. Recarga. Debe salir la pausa "¿A qué vienes?".
+
+### Los íconos
+
+En Safari: **Share → View More → Add to Home Screen**, y **apaga "Open as Web App"**. Si lo dejas
+encendido, el filtro no corre y vuelven los Reels y los Shorts.
+
+<img src="docs/ajustes.png" alt="Preload Top Hit apagado en los ajustes de Safari, y Open as Web App apagado al crear el ícono" width="520">
+
+## 2. Poner el candado
+
+Úsalo primero unos días. Cuando confirmes que el filtro te sirve:
+
+1. Borra las apps de Instagram, YouTube y TikTok, y los navegadores que no sean Safari.
+   Tus cuentas no se borran. Con las apps se van sus notificaciones, también las de mensajes.
+2. **Settings → Screen Time → Content & Privacy Restrictions → iTunes & App Store Purchases**:
+   pon *Installing Apps* en **Don't Allow**.
+3. En **Screen Time**, crea un código. **Que lo ponga otra persona y no te lo diga.**
+
+El paso 3 es el que importa: un límite que tú mismo puedes quitar no es un límite.
+No le pongas "límite de app" a Instagram ni a YouTube: puede bloquear también su página web.
+
+## Qué dicen los estudios
+
+| Lo que hace Sin Scroll | De dónde sale |
+|---|---|
+| Una pausa con el botón **Salir** primero | Con la app *one sec*, 280 personas abrieron un 57 % menos las apps que eligieron, tras 6 semanas. En un experimento aparte, lo que más sirvió fue ofrecer la salida; la espera también ayudó; el mensaje solo, no. La prueba de 6 semanas no tuvo grupo de control. [Grüning y otros, 2023](https://doi.org/10.1073/pnas.2213114120) |
+| Quitar el feed, y un código que no tienes tú | El 31 % del uso de redes se atribuye a problemas de autocontrol. Y reducirlo por un tiempo sigue teniendo efecto después. [Allcott y otros, 2022](https://doi.org/10.1257/aer.20210867) |
+| Quitar notificaciones y sumar cambios pequeños | Una combinación de hasta diez cambios bajó el tiempo de pantalla y mejoró el sueño frente a un grupo de control (70 personas). [Olson y otros, 2022](https://doi.org/10.1007/s11469-022-00826-w) |
+
+**Ten listo un reemplazo.** En un ensayo de dos semanas sin internet en el celular mejoraron el ánimo y la
+atención, y parte de la mejora de ánimo vino de usar ese tiempo en gente, ejercicio y aire libre. Eso sí: solo 1 de cada
+4 cumplió. [Castelo y otros, 2025](https://doi.org/10.1093/pnasnexus/pgaf017)
+
+**Lo que no prometen.** Dejar las redes por completo no mejoró el ánimo en
+[un metaanálisis de 10 estudios](https://doi.org/10.1038/s41598-025-90984-3);
+[otro de 20](https://doi.org/10.3390/bs15030290) encontró una mejora pequeña. Ninguno probó Sin Scroll.
+Esto es una herramienta, no un tratamiento: si sientes que se te sale de las manos, habla con un profesional.
+
+## Privacidad y seguridad
+
+- **No envía nada a ningún lado.** No hace peticiones de red, no usa servidores ni estadísticas.
+- **No toca tu contraseña ni tus mensajes.** Solo mira la dirección de la página, esconde partes y pausa videos.
+- **Guarda dos datos, en tu propio navegador:** la hora de tu última entrada y la última redirección.
+- **Solo corre en tres sitios:** `www.instagram.com`, `www.youtube.com` y `m.youtube.com`.
+- La extensión Userscripts sí puede leer los sitios que le permitas. Por eso conviene darle solo esos.
+
+No está afiliado a Instagram, Meta, YouTube ni Google.
+
+## Límites conocidos
+
+- Es una barrera, no una pared: la extensión se puede apagar en los ajustes de Safari.
+- No corre en navegación privada, salvo que lo permitas en los ajustes de la extensión.
+- En el inicio de Instagram a veces quedan "Sugerencias para ti" o una silueta de carga.
+- Las historias, las suscripciones y las búsquedas se quedan, y también se puede perder tiempo ahí.
+- A veces YouTube devuelve un Short a su versión vertical. En ese caso te lleva al inicio, vacío.
+- Instagram y YouTube cambian su página cada tanto, y alguna regla puede dejar de servir.
+
+Probado en un iPhone con iOS 27, con sesión iniciada, en diciembre de 2026. En computador se probó solo YouTube, sin
+sesión y en Chromium.
+
+## Cambiarlo a tu gusto
+
+Todo está en [`sin-scroll.user.js`](sin-scroll.user.js):
+
+- `ESPERA_S`: segundos antes de poder entrar (10).
+- `PASE_MS`: cada cuánto vuelve la pausa (15 minutos).
+- `CSS`: qué se esconde. ¿Quieres conservar el inicio de YouTube? Borra la línea `ytm-rich-grid-renderer`.
+
+Para actualizar, borra primero el archivo viejo del iPhone: iOS no lo reemplaza, crea una copia al lado.
+
+La prueba de las reglas corre con Node, sin instalar nada más:
+
+```bash
+node test.js
+```
+
+¿Reapareció algo? Abre un *issue* con la página y una captura **sin datos personales**.
+
+## Licencia
+
+[MIT](LICENSE)
