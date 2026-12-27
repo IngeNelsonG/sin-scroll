@@ -1,0 +1,27 @@
+name: Reapareció algo o algo falla
+description: Instagram y YouTube cambian su página cada tanto. Avisa aquí.
+body:
+  - type: markdown
+    attributes:
+      value: "**Esto es público.** No pongas tu usuario, tus mensajes ni caras de otras personas."
+  - type: dropdown
+    attributes:
+      label: Sitio
+      options: [Instagram, YouTube]
+    validations: { required: true }
+  - type: textarea
+    attributes:
+      label: Qué pasó
+      placeholder: "En el inicio volvieron a salir Shorts debajo de los videos."
+    validations: { required: true }
+  - type: input
+    attributes:
+      label: Versión de iOS
+    validations: { required: true }
+  - type: checkboxes
+    attributes:
+      label: Antes de enviar
+      options:
+        - label: Abrí la página en Safari, no desde un ícono con "Open as Web App" encendido.
+        - label: "\"Preload Top Hit\" está apagado."
+        - label: Tengo la última versión del filtro.

@@ -1,7 +1,7 @@
 // ==UserScript==
-// @name         Sin Scroll
+// @name         sin-scroll
 // @description  Instagram y YouTube sin Reels, Shorts ni feed infinito
-// @version      1.2.0
+// @version      1.2.1
 // @match        *://www.instagram.com/*
 // @match        *://www.youtube.com/*
 // @match        *://m.youtube.com/*

@@ -25,19 +25,35 @@ tienen versión web, y esa sí se puede limpiar. Por eso son dos piezas:
 
 ## 1. Instalar el filtro
 
-Necesitas un iPhone con iOS 15.4 o superior. Los nombres de los ajustes están en
-inglés, como en las capturas; en tu iPhone pueden salir en español.
+Necesitas un iPhone con iOS 15.4 o superior. Los nombres de los ajustes están en inglés, como en las
+capturas; en tu iPhone pueden salir en español.
+
+**Preparar Safari**
 
 1. Instala [Userscripts](https://apps.apple.com/app/userscripts/id1463298887) (gratis y de
    [código abierto](https://github.com/quoid/userscripts)) y ábrela una vez.
 2. **Settings → Apps → Safari → Extensions → Userscripts**: actívala.
 3. **Settings → Apps → Safari → Preload Top Hit**: apágalo. Encendido, Safari carga la página por
    adelantado y [se salta el filtro](https://github.com/quoid/userscripts/issues/977).
-4. Descarga [`sin-scroll.user.js`](sin-scroll.user.js) (botón *Download raw file*) y muévelo, con la app
-   Archivos, a **En mi iPhone → Userscripts**.
-5. Abre `instagram.com` en Safari → botón de menú de la barra → **Userscripts** → permitir siempre
-   **en este sitio web**. Repite con `m.youtube.com`. No hace falta darle permiso para todos los sitios.
-6. Recarga. Debe salir la pausa "¿A qué vienes?".
+
+**Poner el filtro**
+
+4. Abre **[este enlace](https://raw.githubusercontent.com/IngeNelsonG/sin-scroll/main/sin-scroll.user.js)**
+   en Safari. Vas a ver el código: es normal.
+5. Toca el botón de menú, a la izquierda de la dirección → **Userscripts** → **Tap to install**.
+6. Abre `instagram.com` → el mismo menú → **Userscripts** → permitir siempre **en este sitio web**.
+   Repite con `m.youtube.com`. No hace falta darle permiso para todos los sitios.
+7. Recarga. Debe salir la pausa "¿A qué vienes?".
+
+<details>
+<summary>¿No sale "Tap to install"? Hazlo con la app Archivos</summary>
+
+Descarga [`sin-scroll.user.js`](sin-scroll.user.js) (botón *Download raw file*) y muévelo a
+**En mi iPhone → Userscripts**, sin cambiarle el nombre. Sigue en el paso 6.
+
+</details>
+
+**Actualizar:** repite los pasos 4 y 5; dirá *Tap to re-install*. El filtro nunca se actualiza solo.
 
 ### Los íconos
 
@@ -48,15 +64,20 @@ encendido, el filtro no corre y vuelven los Reels y los Shorts.
 
 ## 2. Poner el candado
 
-Úsalo primero unos días. Cuando confirmes que el filtro te sirve:
+Usa el filtro unos días. Cuando confirmes que te sirve:
 
-1. Borra las apps de Instagram, YouTube y TikTok, y los navegadores que no sean Safari.
+1. **Borra las apps** de Instagram, YouTube y TikTok, y los navegadores que no sean Safari.
    Tus cuentas no se borran. Con las apps se van sus notificaciones, también las de mensajes.
-2. **Settings → Screen Time → Content & Privacy Restrictions → iTunes & App Store Purchases**:
-   pon *Installing Apps* en **Don't Allow**.
-3. En **Screen Time**, crea un código. **Que lo ponga otra persona y no te lo diga.**
+2. **Bloquea la instalación de apps** en **Settings → Screen Time**. Según tu versión de iOS:
+   - *Content & Privacy Restrictions → iTunes & App Store Purchases → Installing Apps → Don't Allow*.
+   - *Apps & Websites → App Store → Installing Apps → Blocked*, el camino que
+     [Apple describe para iOS 27](https://support.apple.com/en-us/105121) en el iPhone de un menor.
+3. **Ponle código a Screen Time. Que lo escriba otra persona y no te lo diga.** Si el iPhone pide una
+   cuenta de Apple para recuperar el código, que no sea la tuya.
 
-El paso 3 es el que importa: un límite que tú mismo puedes quitar no es un límite.
+El paso 3 es el que importa: un límite que tú mismo puedes quitar no es un límite. Para instalar
+una app vas a necesitar a esa persona, así que elige a alguien que veas seguido.
+
 No le pongas "límite de app" a Instagram ni a YouTube: puede bloquear también su página web.
 
 ## Qué dicen los estudios
@@ -86,6 +107,18 @@ Esto es una herramienta, no un tratamiento: si sientes que se te sale de las man
 
 No está afiliado a Instagram, Meta, YouTube ni Google.
 
+## Si algo no funciona
+
+| Qué ves | Qué revisar |
+|---|---|
+| No sale la pausa y hay Reels o Shorts | Entra por Safari, con *Preload Top Hit* apagado y el permiso del paso 6 dado |
+| Falla solo desde el ícono | Se creó con *Open as Web App* encendido: bórralo y créalo otra vez |
+| Un enlace abre la app original | Sigue instalada. Bórrala (paso 1 del candado) |
+| La pausa no sale siempre | Es así: vuelve cada 15 minutos, no en cada visita |
+| Quiero quitarlo todo | Borra `sin-scroll.user.js` en Archivos → Userscripts, o desinstala la extensión |
+
+¿Sigue igual? [Cuéntalo aquí](https://github.com/IngeNelsonG/sin-scroll/issues/new/choose), **sin datos personales**.
+
 ## Límites conocidos
 
 - Es una barrera, no una pared: la extensión se puede apagar en los ajustes de Safari.
@@ -106,15 +139,11 @@ Todo está en [`sin-scroll.user.js`](sin-scroll.user.js):
 - `PASE_MS`: cada cuánto vuelve la pausa (15 minutos).
 - `CSS`: qué se esconde. ¿Quieres conservar el inicio de YouTube? Borra la línea `ytm-rich-grid-renderer`.
 
-Para actualizar, borra primero el archivo viejo del iPhone: iOS no lo reemplaza, crea una copia al lado.
-
-La prueba de las reglas corre con Node, sin instalar nada más:
+Ojo: actualizar borra tus cambios. La prueba de las reglas corre con Node, sin instalar nada más:
 
 ```bash
 node test.js
 ```
-
-¿Reapareció algo? Abre un *issue* con la página y una captura **sin datos personales**.
 
 ## Licencia
 

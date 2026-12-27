@@ -43,4 +43,6 @@ assert.strictEqual(sinRebote('/watch?v=a', { a: '/watch?v=a', t: ya - 400 }, ya)
 assert.strictEqual(sinRebote('/p/a/', { a: '/p/a/', t: ya - 400 }, ya), '/direct/inbox/', 'rebote en Instagram');
 assert.strictEqual(sinRebote('/watch?v=b', { a: '/watch?v=a', t: ya - 400 }, ya), '/watch?v=b', 'otro video');
 assert.strictEqual(sinRebote('/watch?v=a', { a: '/watch?v=a', t: ya - 60_000 }, ya), '/watch?v=a', 'el mismo, más tarde');
+// Userscripts guarda el archivo con el @name: si no coinciden, actualizar deja dos copias.
+assert.match(readFileSync(join(__dirname, 'sin-scroll.user.js'), 'utf8'), /^\/\/ @name +sin-scroll$/m);
 console.log(`ok: ${Object.keys(casos).length} casos`);
