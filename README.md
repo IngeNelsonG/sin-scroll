@@ -5,10 +5,15 @@ Gratis, sin cuenta de desarrollador y en un solo archivo que puedes leer complet
 
 ![La pausa al entrar, y la búsqueda de YouTube sin filtro y con filtro](docs/antes-despues.png)
 
-| | Se va | Se queda |
-|---|---|---|
-| **Instagram** | Reels, feed de inicio, cuadrícula de Explorar | Mensajes, historias, perfiles, búsqueda |
-| **YouTube** | Shorts, inicio, recomendados y, en computador, la reproducción automática | Búsqueda, suscripciones, videos normales |
+**Instagram**
+
+- ❌ Se va: Reels, feed de inicio y cuadrícula de Explorar.
+- ✅ Se queda: mensajes, historias, perfiles y búsqueda.
+
+**YouTube**
+
+- ❌ Se va: Shorts, inicio, recomendados y, en computador, la reproducción automática.
+- ✅ Se queda: búsqueda, suscripciones y videos normales.
 
 Si alguien te manda un Reel o un Short, se abre solo ese, sin "siguiente".
 
