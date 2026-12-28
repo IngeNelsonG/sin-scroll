@@ -77,12 +77,15 @@ Usa el filtro unos días. Cuando confirmes que te sirve:
 
 1. **Borra las apps** de Instagram, YouTube y TikTok, y los navegadores que no sean Safari.
    Tus cuentas no se borran. Con las apps se van sus notificaciones, también las de mensajes.
-2. **Bloquea la instalación de apps** en **Settings → Screen Time**. Según tu versión de iOS:
-   - *Content & Privacy Restrictions → iTunes & App Store Purchases → Installing Apps → Don't Allow*.
-   - *Apps & Websites → App Store → Installing Apps → Blocked*, el camino que
-     [Apple describe para iOS 27](https://support.apple.com/en-us/105121) en el iPhone de un menor.
-3. **Ponle código a Screen Time. Que lo escriba otra persona y no te lo diga.** Si el iPhone pide una
-   cuenta de Apple para recuperar el código, que no sea la tuya.
+2. **Bloquea la instalación de apps.** En **Settings → Screen Time → Content & Privacy Restrictions**,
+   enciende el interruptor de arriba. Luego *iTunes & App Store Purchases → Installing Apps → Don't Allow*.
+3. **Ponle código, y que lo escriba otra persona sin decírtelo.** En **Settings → Screen Time**, baja hasta
+   *Passcode & Management → Lock Screen Time Settings* ([pasos de Apple para iOS 27](https://support.apple.com/126533)).
+4. **Cuidado con la cuenta de recuperación.** Al final te pide una cuenta de Apple. **No pongas la tuya:** con ella
+   puedes cambiar el código tú mismo. Que esa persona ponga la suya, o sáltenlo. Si lo saltan y se olvida el código,
+   Apple dice que no podrás quitarlo ni cambiarlo: guárdenlo bien.
+5. **Compruébalo.** El ícono de la App Store debe desaparecer. Prueba también *Change Screen Time Passcode*:
+   si te deja cambiarlo solo con Face ID, el candado no te está frenando.
 
 El paso 3 es el que importa: un límite que tú mismo puedes quitar no es un límite. Para instalar
 una app vas a necesitar a esa persona, así que elige a alguien que veas seguido.
