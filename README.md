@@ -41,6 +41,7 @@ capturas; en tu iPhone pueden salir en español.
 4. Abre **[este enlace](https://raw.githubusercontent.com/IngeNelsonG/sin-scroll/main/sin-scroll.user.js)**
    en Safari. Vas a ver el código: es normal.
 5. Toca el botón de menú, a la izquierda de la dirección → **Userscripts** → **Tap to install**.
+   Si no ves *Userscripts*, baja en ese menú.
 6. Abre `instagram.com` → el mismo menú → **Userscripts** → permitir siempre **en este sitio web**.
    Repite con `m.youtube.com`. No hace falta darle permiso para todos los sitios.
 7. Recarga. Debe salir la pausa "¿A qué vienes?".
@@ -57,8 +58,16 @@ Descarga [`sin-scroll.user.js`](sin-scroll.user.js) (botón *Download raw file*)
 
 ### Los íconos
 
-En Safari: **Share → View More → Add to Home Screen**, y **apaga "Open as Web App"**. Si lo dejas
-encendido, el filtro no corre y vuelven los Reels y los Shorts.
+Deja **uno solo por sitio**, creado desde Safari:
+
+1. Abre `instagram.com` → **Share → View More → Add to Home Screen**.
+2. **Apaga "Open as Web App"**. Encendido, el filtro no corre y vuelven los Reels y los Shorts.
+3. Ponle un nombre que reconozcas, como "IG limpio". Repite con `m.youtube.com`.
+4. Borra los accesos anteriores: el ícono es idéntico y es fácil abrir el que no es.
+
+**¿Cuál es el bueno?** Ábrelo. El bueno muestra abajo la barra de dirección de Safari y la pausa
+"¿A qué vienes?" (si no entraste en los últimos 15 minutos). El malo llena la pantalla, sin esa barra.
+Para borrarlo, mantenlo presionado → **Delete Bookmark**, y lee el nombre antes de confirmar.
 
 <img src="docs/ajustes.png" alt="Preload Top Hit apagado en los ajustes de Safari, y Open as Web App apagado al crear el ícono" width="520">
 
@@ -112,8 +121,9 @@ No está afiliado a Instagram, Meta, YouTube ni Google.
 | Qué ves | Qué revisar |
 |---|---|
 | No sale la pausa y hay Reels o Shorts | Entra por Safari, con *Preload Top Hit* apagado y el permiso del paso 6 dado |
-| Falla solo desde el ícono | Se creó con *Open as Web App* encendido: bórralo y créalo otra vez |
-| Un enlace abre la app original | Sigue instalada. Bórrala (paso 1 del candado) |
+| Falla solo desde el ícono | Se creó con *Open as Web App* encendido: bórralo y [créalo otra vez](#los-íconos) |
+| No encuentro los íconos | Un modo de concentración, como Sueño, puede ocultar pantallas de inicio. Búscalos por nombre |
+| Un enlace, *Open* o *Use the app* abre la app original | Sigue instalada. Bórrala (paso 1 del candado) |
 | La pausa no sale siempre | Es así: vuelve cada 15 minutos, no en cada visita |
 | Quiero quitarlo todo | Borra `sin-scroll.user.js` en Archivos → Userscripts, o desinstala la extensión |
 
