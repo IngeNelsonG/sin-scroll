@@ -55,8 +55,9 @@ capturas; en tu iPhone pueden salir en español.
 
 4. Abre **[este enlace](https://raw.githubusercontent.com/IngeNelsonG/sin-scroll/main/sin-scroll.user.js)**
    en Safari. Vas a ver el código: es normal.
-5. Toca el botón de menú, a la izquierda de la dirección → **Userscripts** → **Tap to install**.
-   Si no ves *Userscripts*, baja en ese menú.
+5. Toca el botón de menú, a la izquierda de la dirección → **Userscripts**. Si no lo ves, baja en ese menú.
+   Safari pide permiso para `raw.githubusercontent.com`, la página del código: elige **Allow for One Day**.
+   Luego **Tap to install** → **Install**. Debe decir *Userscript Installed*.
 6. Abre `instagram.com` → el mismo menú → **Userscripts** → permitir siempre **en este sitio web**.
    Repite con `m.youtube.com`. No hace falta darle permiso para todos los sitios.
 7. Recarga. Debe salir la pausa "¿A qué vienes?".
@@ -69,7 +70,7 @@ Descarga [`sin-scroll.user.js`](sin-scroll.user.js) (botón *Download raw file*)
 
 </details>
 
-**Actualizar:** repite los pasos 4 y 5; dirá *Tap to re-install*. El filtro nunca se actualiza solo.
+**Actualizar:** repite los pasos 4 y 5; el botón suele decir *Tap to re-install*. El filtro nunca se actualiza solo.
 
 ### Los íconos
 
@@ -160,7 +161,8 @@ No está afiliado a Instagram, Meta, YouTube ni Google.
 
 - Es una barrera, no una pared: la extensión se puede apagar en los ajustes de Safari.
 - No corre en navegación privada, salvo que lo permitas en los ajustes de la extensión.
-- En el inicio de Instagram a veces quedan "Sugerencias para ti" o una silueta de carga.
+- En el inicio de Instagram no cargan publicaciones aunque bajes, pero a veces quedan "Sugerencias para ti" o una
+  silueta de carga.
 - Las historias, las suscripciones y las búsquedas se quedan, y también se puede perder tiempo ahí.
 - A veces YouTube devuelve un Short a su versión vertical. En ese caso te lleva al inicio, vacío.
 - Instagram y YouTube cambian su página cada tanto, y alguna regla puede dejar de servir.
