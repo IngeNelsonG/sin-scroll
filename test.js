@@ -45,4 +45,9 @@ assert.strictEqual(sinRebote('/watch?v=b', { a: '/watch?v=a', t: ya - 400 }, ya)
 assert.strictEqual(sinRebote('/watch?v=a', { a: '/watch?v=a', t: ya - 60_000 }, ya), '/watch?v=a', 'el mismo, más tarde');
 // Userscripts guarda el archivo con el @name: si no coinciden, actualizar deja dos copias.
 assert.match(readFileSync(join(__dirname, 'sin-scroll.user.js'), 'utf8'), /^\/\/ @name +sin-scroll$/m);
+// La extensión de Android usa este mismo archivo: versión y sitios no se pueden separar.
+const script = readFileSync(join(__dirname, 'sin-scroll.user.js'), 'utf8');
+const manifest = require('./android/extension/manifest.json');
+assert.strictEqual(manifest.version, script.match(/^\/\/ @version +(\S+)$/m)[1]);
+assert.deepStrictEqual(manifest.content_scripts[0].matches, [...script.matchAll(/^\/\/ @match +(\S+)$/gm)].map((m) => m[1]));
 console.log(`ok: ${Object.keys(casos).length} casos`);

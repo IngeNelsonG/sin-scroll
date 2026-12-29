@@ -16,12 +16,13 @@ body:
     validations: { required: true }
   - type: input
     attributes:
-      label: Versión de iOS
+      label: Celular y versión
+      placeholder: "iPhone con iOS 27, o Samsung con Android 16"
     validations: { required: true }
   - type: checkboxes
     attributes:
       label: Antes de enviar
       options:
-        - label: Abrí la página en Safari, no desde un ícono con "Open as Web App" encendido.
-        - label: "\"Preload Top Hit\" está apagado."
+        - label: Entré por Safari (iPhone) o por Firefox (Android), no por la app original.
+        - label: "En iPhone: \"Preload Top Hit\" y \"Open as Web App\" están apagados."
         - label: Tengo la última versión del filtro.
