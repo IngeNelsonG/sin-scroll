@@ -19,11 +19,11 @@ Si alguien te manda un Reel o un Short, se abre solo ese, sin "siguiente".
 
 ## Elige dónde lo quieres
 
-| Dónde | Navegador | Se actualiza |
-|---|---|---|
-| **[iPhone →](iphone/README.md)** | Safari | A mano |
-| **[Android →](android/README.md)** | Firefox | Solo |
-| **[Computador →](computador/README.md)** | Chrome, Edge, Brave o Firefox | A mano; en Firefox, solo |
+| Dónde | Navegador |
+|---|---|
+| **[iPhone →](iphone/README.md)** | Safari |
+| **[Android →](android/README.md)** | Firefox |
+| **[Computador →](computador/README.md)** | Chrome, Edge, Brave o Firefox |
 
 Todos usan el mismo filtro, [`sin-scroll.user.js`](sin-scroll.user.js).
 
