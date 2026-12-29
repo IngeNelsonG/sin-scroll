@@ -1,7 +1,7 @@
 # Sin Scroll
 
-Instagram y YouTube en el celular, sin Reels, sin Shorts y sin feed infinito.
-Gratis, sin cuenta de desarrollador y en un solo archivo que puedes leer completo.
+Instagram y YouTube sin Reels, sin Shorts y sin feed infinito, en el celular y en el computador.
+Gratis, y el filtro es un solo archivo que puedes leer completo.
 
 ![La pausa al entrar, y la búsqueda de YouTube sin filtro y con filtro](docs/antes-despues.png)
 
@@ -17,14 +17,18 @@ Gratis, sin cuenta de desarrollador y en un solo archivo que puedes leer complet
 
 Si alguien te manda un Reel o un Short, se abre solo ese, sin "siguiente".
 
-## Elige tu celular
+## Elige dónde lo quieres
 
-| | |
-|---|---|
-| **[iPhone →](iphone/README.md)** | Con Safari |
-| **[Android →](android/README.md)** | Con Firefox |
+| Dónde | Navegador | Se actualiza |
+|---|---|---|
+| **[iPhone →](iphone/README.md)** | Safari | A mano |
+| **[Android →](android/README.md)** | Firefox | Solo |
+| **[Computador →](computador/README.md)** | Chrome, Edge, Brave o Firefox | A mano; en Firefox, solo |
 
-Los dos usan el mismo filtro, [`sin-scroll.user.js`](sin-scroll.user.js).
+Todos usan el mismo filtro, [`sin-scroll.user.js`](sin-scroll.user.js).
+
+**¿Y en Chrome, Brave o Samsung Internet del celular Android?** No se puede: ahí esos navegadores no dejan instalar una
+extensión como esta. Tampoco funciona dentro de las apps de Instagram y YouTube.
 
 Así queda por dentro, después de tocar **Entrar**:
 
@@ -37,8 +41,8 @@ también quita lo útil: los mensajes, un tutorial, una búsqueda.
 
 Las dos tienen versión web, y esa sí se puede limpiar. Son dos pasos:
 
-1. **Instalas el filtro** en el navegador, y entras desde dos íconos.
-2. **Quitas las apps originales**, para que esos íconos sean la única entrada.
+1. **Instalas el filtro** en el navegador. En el celular entras desde dos íconos.
+2. **Quitas las apps originales** del celular, para que esos íconos sean la única entrada.
 
 ## Qué dicen los estudios
 
@@ -75,9 +79,9 @@ No está afiliado a Instagram, Meta, YouTube ni Google.
 - Las historias, las suscripciones y las búsquedas se quedan, y también se puede perder tiempo ahí.
 - A veces YouTube devuelve un Short a su versión vertical. En ese caso te lleva al inicio, vacío.
 - Instagram y YouTube cambian su página cada tanto, y alguna regla puede dejar de servir.
-- En computador solo se probó YouTube, sin iniciar sesión.
+- En Android y en computador se probó sin iniciar sesión. Con cuenta, solo en iPhone.
 
-¿Algo falla? Mira la tabla de la guía de tu celular o [cuéntalo aquí](https://github.com/IngeNelsonG/sin-scroll/issues/new/choose),
+¿Algo falla? Mira la tabla de tu guía o [cuéntalo aquí](https://github.com/IngeNelsonG/sin-scroll/issues/new/choose),
 **sin datos personales**.
 
 ## Cambiarlo a tu gusto
@@ -88,7 +92,7 @@ Todo está en [`sin-scroll.user.js`](sin-scroll.user.js):
 - `PASE_MS`: cada cuánto vuelve la pausa (15 minutos).
 - `CSS`: qué se esconde. ¿Quieres conservar el inicio de YouTube? Borra la línea `ytm-rich-grid-renderer`.
 
-Ojo: actualizar borra tus cambios, y en Android se actualiza solo. La prueba de las reglas corre con Node, sin instalar nada más:
+Ojo: actualizar borra tus cambios, y con Violentmonkey se actualiza solo. La prueba de las reglas corre con Node, sin instalar nada más:
 
 ```bash
 node test.js

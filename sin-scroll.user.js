@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         sin-scroll
 // @description  Instagram y YouTube sin Reels, Shorts ni feed infinito
-// @version      1.2.1
+// @version      1.2.2
 // @match        *://www.instagram.com/*
 // @match        *://www.youtube.com/*
 // @match        *://m.youtube.com/*
@@ -81,6 +81,7 @@ html[data-ruta="bloqueada"] body { display: none !important; }
 }
 #sin-scroll-pausa p { margin: 0 0 16px; font-size: 26px; font-weight: 700; color: #fff; }
 #sin-scroll-pausa button {
+  width: 100%; max-width: 480px; align-self: center;
   min-height: 52px; border: 0; border-radius: 14px; font: 600 17px system-ui;
   background: #fff; color: #111; cursor: pointer;
 }

@@ -1,8 +1,8 @@
 # Sin Scroll en Android
 
-Dos pasos: instalas el filtro en Firefox y apagas las apps originales. ¿Tienes iPhone? [Ve a su guía](../iphone/README.md).
+Dos pasos: instalas el filtro en Firefox y apagas las apps originales. ¿Otro equipo? [iPhone](../iphone/README.md) · [Computador](../computador/README.md).
 
-Tiene que ser Firefox: Chrome en Android no acepta extensiones.
+Tiene que ser Firefox: en Android, Chrome, Brave y Samsung Internet no dejan instalar una extensión como esta.
 
 ## 1. Instalar el filtro
 
@@ -72,15 +72,3 @@ Los demás límites, los estudios y la privacidad están en la [página principa
 Probado en diciembre de 2026 en un Android 16 simulado, con Firefox 162 y Violentmonkey 2.50, **sin iniciar sesión**.
 Falta probarlo en un celular real y con cuenta: si lo usas, [cuenta cómo te fue](https://github.com/IngeNelsonG/sin-scroll/issues/new/choose).
 En tu celular, algunos nombres de los ajustes pueden cambiar según la marca.
-
-<details>
-<summary>Para programadores: la extensión propia</summary>
-
-`extension/manifest.json` empaca el mismo filtro como extensión de Firefox, que solo pide permiso para Instagram y
-YouTube. Ya funciona en el Android simulado, pero no está publicada en la tienda de Mozilla. Para armarla, desde esta carpeta:
-
-```bash
-zip -j sin-scroll.zip extension/manifest.json ../sin-scroll.user.js
-```
-
-</details>

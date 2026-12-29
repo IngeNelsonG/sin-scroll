@@ -1,6 +1,6 @@
 # Sin Scroll en iPhone
 
-Dos pasos: instalas el filtro en Safari y borras las apps originales. ¿Tienes Android? [Ve a su guía](../android/README.md).
+Dos pasos: instalas el filtro en Safari y borras las apps originales. ¿Otro equipo? [Android](../android/README.md) · [Computador](../computador/README.md).
 
 ## 1. Instalar el filtro
 
