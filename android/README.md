@@ -31,6 +31,8 @@ Tiene que ser Firefox: en Android, Chrome, Brave y Samsung Internet no dejan ins
 2. Repite con `m.youtube.com`. Ahí la opción se llama **Agregar a pantalla de inicio** y puedes ponerle un nombre, como
    "YT limpio".
 
+<img src="img/crear-icono.png" alt="Menú de Firefox con Agregar a pantalla de inicio marcado, y la confirmación Agregar a pantalla principal" width="520">
+
 **¿Cuál es el bueno?** El que tiene el zorrito de Firefox en la esquina. Instagram se abre a pantalla completa y el
 filtro funciona igual.
 
@@ -42,10 +44,18 @@ Usa el filtro unos días. Cuando confirmes que te sirve, mantén presionado el �
 **Información de la app** → **Desinstalar**. YouTube suele venir de fábrica y no se deja desinstalar: toca **Inhabilitar**,
 que se puede deshacer ahí mismo. Tus cuentas no se borran. Con las apps se van sus notificaciones, también las de mensajes.
 
+<img src="img/apagar.png" alt="Información de la app de YouTube con el botón Inhabilitar marcado" width="260">
+
 El filtro solo corre en Firefox: si abres Instagram o YouTube en Chrome, ahí todo sigue igual.
 
 **Los enlaces que te mandan** se abren en tu navegador predeterminado. Para que pasen por el filtro, pon Firefox en
 **Ajustes del celular → Apps → Apps predeterminadas → App de navegador**.
+
+## Así queda
+
+<img src="../docs/como-funciona.png" alt="Los íconos, la pausa, YouTube sin feed ni Shorts, y un Short abierto como video normal" width="520">
+
+El inicio vacío es a propósito: busca lo que necesitas o abre tus mensajes.
 
 ## Si algo no funciona
 

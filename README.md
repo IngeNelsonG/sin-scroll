@@ -1,9 +1,26 @@
 # Sin Scroll
 
-Instagram y YouTube sin Reels, sin Shorts y sin feed infinito, en el celular y en el computador.
-Gratis, y el filtro es un solo archivo que puedes leer completo.
+**Instagram y YouTube sin Reels, sin Shorts y sin feed infinito.** Para entrar a lo que ibas, y salir.
+
+Es un filtro gratis para el navegador de tu celular o computador. No es una app: limpia las páginas de Instagram y
+YouTube mientras las usas. No necesitas saber de programación.
 
 ![La pausa al entrar, y la búsqueda de YouTube sin filtro y con filtro](docs/antes-despues.png)
+
+**[Instalar en iPhone](iphone/README.md)** · **[Instalar en Android](android/README.md)** · **[Instalar en computador](computador/README.md)**
+
+## Cómo funciona
+
+1. **Abres** Instagram o YouTube desde un ícono, como siempre.
+2. **Sale una pausa:** "¿A qué vienes?". **Salir** está listo de una vez. **Entrar** se activa a los 10 segundos.
+3. **Entras** a la página de siempre, con tu cuenta, pero sin nada que te enganche.
+4. **Si te mandan un Reel o un Short,** se abre solo ese, sin "siguiente".
+
+La pausa vuelve cada 15 minutos, no en cada visita.
+
+<img src="docs/como-funciona.png" alt="Cuatro capturas en Android: los íconos, la pausa, YouTube sin feed ni Shorts, y un Short abierto como video normal" width="560">
+
+## Qué cambia
 
 **Instagram**
 
@@ -15,9 +32,15 @@ Gratis, y el filtro es un solo archivo que puedes leer completo.
 - ❌ Se va: Shorts, inicio, recomendados y, en computador, la reproducción automática.
 - ✅ Se queda: búsqueda, suscripciones y videos normales.
 
-Si alguien te manda un Reel o un Short, se abre solo ese, sin "siguiente".
+**El inicio queda vacío, y es a propósito.** No está dañado: busca lo que necesitas o abre tus mensajes. Así se ve en iPhone:
 
-## Elige dónde lo quieres
+<img src="docs/inicio.png" alt="Inicio de Instagram en iPhone con solo las historias y sin pestaña de Reels, e inicio de YouTube vacío y sin pestaña de Shorts" width="560">
+
+Y así en el computador:
+
+<img src="docs/computador.png" alt="La pausa en el computador, y el inicio de YouTube vacío" width="560">
+
+## Instálalo
 
 | Dónde | Navegador |
 |---|---|
@@ -25,24 +48,45 @@ Si alguien te manda un Reel o un Short, se abre solo ese, sin "siguiente".
 | **[Android →](android/README.md)** | Firefox |
 | **[Computador →](computador/README.md)** | Chrome, Edge, Brave o Firefox |
 
-Todos usan el mismo filtro, [`sin-scroll.user.js`](sin-scroll.user.js).
+Cada guía va paso a paso y con capturas. En el celular son dos cosas:
 
-**¿Y en Chrome, Brave o Samsung Internet del celular Android?** No se puede: ahí esos navegadores no dejan instalar una
-extensión como esta. Tampoco funciona dentro de las apps de Instagram y YouTube.
+1. **Instalas el filtro** en el navegador y creas dos íconos.
+2. **Quitas las apps originales**, para que esos íconos sean la única entrada. Hazlo cuando hayas comprobado que te sirve.
 
-Así queda por dentro, después de tocar **Entrar**:
+## Preguntas frecuentes
 
-<img src="docs/inicio.png" alt="Inicio de Instagram con solo las historias y sin pestaña de Reels, e inicio de YouTube vacío y sin pestaña de Shorts" width="520">
+**¿Por qué tengo que quitar las apps?**
+El filtro solo limpia páginas web. Dentro de las apps de Instagram y YouTube no puede hacer nada.
+
+**¿Pierdo mi cuenta, mis mensajes o mis suscripciones?**
+No. Quitar la app no borra tu cuenta. Entras con el mismo usuario desde el navegador.
+
+**¿Me siguen llegando notificaciones?**
+Las de esas apps no, tampoco las de mensajes. Los ves cuando entras.
+
+**¿Cuesta algo? ¿Tengo que registrarme?**
+No y no.
+
+**¿Alguien puede ver mi contraseña o lo que hago?**
+El filtro no envía nada a ningún lado. El detalle está en [Privacidad y seguridad](#privacidad-y-seguridad).
+
+**¿Sirve en Chrome, Brave o Samsung Internet del celular Android?**
+No. En Android, esos navegadores no dejan instalar una extensión como esta. Usa Firefox.
+
+**¿Quita los anuncios?**
+No es un bloqueador de anuncios. Se van los que estaban en las partes escondidas; los de los videos siguen.
+
+**¿Y si me arrepiento?**
+Quitas la extensión y vuelves a instalar las apps. Todo queda como antes.
+
+**¿Y si un día vuelve a salir algo?**
+Instagram y YouTube cambian seguido. Primero actualiza el filtro (está en tu guía). Si sigue,
+[cuéntalo aquí](https://github.com/IngeNelsonG/sin-scroll/issues/new/choose), **sin datos personales**.
 
 ## Por qué existe
 
-Los límites de tiempo del celular se saltan con un botón. Y borrar Instagram o YouTube
-también quita lo útil: los mensajes, un tutorial, una búsqueda.
-
-Las dos tienen versión web, y esa sí se puede limpiar. Son dos pasos:
-
-1. **Instalas el filtro** en el navegador. En el celular entras desde dos íconos.
-2. **Quitas las apps originales** del celular, para que esos íconos sean la única entrada.
+Los límites de tiempo del celular se saltan con un botón. Y borrar Instagram o YouTube también quita lo útil: los
+mensajes, un tutorial, una búsqueda. Pero las dos tienen versión web, y esa sí se puede limpiar.
 
 ## Qué dicen los estudios
 
@@ -81,16 +125,14 @@ No está afiliado a Instagram, Meta, YouTube ni Google.
 - Instagram y YouTube cambian su página cada tanto, y alguna regla puede dejar de servir.
 - En Android y en computador se probó sin iniciar sesión. Con cuenta, solo en iPhone.
 
-¿Algo falla? Mira la tabla de tu guía o [cuéntalo aquí](https://github.com/IngeNelsonG/sin-scroll/issues/new/choose),
-**sin datos personales**.
-
 ## Cambiarlo a tu gusto
 
-Todo está en [`sin-scroll.user.js`](sin-scroll.user.js):
+Para quien sabe un poco de código. Todos los navegadores usan el mismo archivo, [`sin-scroll.user.js`](sin-scroll.user.js):
 
 - `ESPERA_S`: segundos antes de poder entrar (10).
 - `PASE_MS`: cada cuánto vuelve la pausa (15 minutos).
-- `CSS`: qué se esconde. ¿Quieres conservar el inicio de YouTube? Borra la línea `ytm-rich-grid-renderer`.
+- `CSS`: qué se esconde. ¿Quieres conservar el inicio de YouTube? Borra la línea `ytm-rich-grid-renderer` (celular) o
+  `ytd-browse[page-subtype="home"]` (computador).
 
 Ojo: actualizar borra tus cambios, y con Violentmonkey se actualiza solo. La prueba de las reglas corre con Node, sin instalar nada más:
 

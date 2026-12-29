@@ -64,6 +64,12 @@ El filtro solo corre en Safari: si tienes otro navegador, ahí todo sigue igual.
 
 Con esto ya queda completo.
 
+### Así queda
+
+<img src="../docs/inicio.png" alt="Inicio de Instagram con solo las historias, e inicio de YouTube vacío y sin pestaña de Shorts" width="520">
+
+El inicio vacío es a propósito: busca lo que necesitas o abre tus mensajes.
+
 ### Opcional: un candado
 
 Solo si terminas reinstalando las apps. Es un código que no tienes tú, así que piénsalo bien antes de ponerlo:
