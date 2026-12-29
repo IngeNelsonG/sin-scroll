@@ -75,6 +75,7 @@ No está afiliado a Instagram, Meta, YouTube ni Google.
 - Las historias, las suscripciones y las búsquedas se quedan, y también se puede perder tiempo ahí.
 - A veces YouTube devuelve un Short a su versión vertical. En ese caso te lleva al inicio, vacío.
 - Instagram y YouTube cambian su página cada tanto, y alguna regla puede dejar de servir.
+- En computador solo se probó YouTube, sin iniciar sesión.
 
 ¿Algo falla? Mira la tabla de la guía de tu celular o [cuéntalo aquí](https://github.com/IngeNelsonG/sin-scroll/issues/new/choose),
 **sin datos personales**.
