@@ -45,6 +45,14 @@ El mismo filtro, en Chrome, Edge, Brave o Firefox. ¿Buscas la del celular? [iPh
 - No corre en ventanas de incógnito, salvo que lo permitas en los detalles de la extensión.
 - Cada navegador va aparte: si usas dos, instálalo en los dos.
 
-Probado en diciembre de 2026 en Chrome y Brave para Mac, **sin iniciar sesión**. En Firefox se probó el YouTube de
-computador desde un Android simulado. Edge usa la misma base que Chrome, pero no se ha probado. Los demás límites están en
-la [página principal](../README.md).
+Probado en diciembre de 2026 en Mac, **sin iniciar sesión**:
+
+| Navegador | Resultado |
+|---|---|
+| Chrome, Edge y Brave | ✅ Todo funciona |
+| Firefox | ✅ El filtro funciona. Se probó como extensión propia, no con Violentmonkey |
+| Opera, Vivaldi y otros basados en Chrome | Deberían servir con los mismos pasos. Sin probar |
+| Safari | Sin probar |
+
+En cada uno se revisó la pausa, el inicio de YouTube, un Short, los recomendados y los Reels. En Chrome y Firefox, también
+la búsqueda. Los demás límites están en la [página principal](../README.md).
